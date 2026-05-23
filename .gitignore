@@ -1,0 +1,16 @@
+# LaTeX intermediate files
+*.aux
+*.log
+*.bbl
+*.blg
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+main.pdf
+
+# Local figure-regeneration scratch
+page_pngs/
+
+.DS_Store
