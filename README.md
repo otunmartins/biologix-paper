@@ -2,7 +2,7 @@
 
 Fairmeta manuscript: **Biologics AI: End-to-End Polymer Excipient Discovery with Agent-Backed Retrosynthesis**.
 
-Repository: [github.com/muhammadhasyim/biologix-paper](https://github.com/muhammadhasyim/biologix-paper)
+Repository: [github.com/otunmartins/biologix-paper](https://github.com/otunmartins/biologix-paper)
 
 Companion to the insulin benchmark preprint ([insulin-ai](https://github.com/otunmartins/insulin-ai)).
 
